@@ -557,6 +557,25 @@
   .path-btn.gold:hover,.path-btn.gold:focus{background:#8d6520;}
   .path .pfine{margin:10px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted);}
   .paths-note{margin:16px 0 0;font-size:13.5px;line-height:1.85;color:#46535f;}
+  .invite-strip{
+    display:flex;flex-direction:column;gap:14px;
+    margin:20px 0 0;padding:18px 18px 16px;
+    background:linear-gradient(180deg,#fffdf7,#fbf6ea);
+    border:1px solid #e7d9b8;border-radius:var(--radius);
+  }
+  @media(min-width:640px){
+    .invite-strip{flex-direction:row;align-items:center;justify-content:space-between;gap:18px;}
+    .invite-strip .is-btn{flex:0 0 auto;}
+  }
+  .invite-strip .is-title{margin:0 0 4px;font-size:15.5px;font-weight:800;color:var(--ink);line-height:1.5;}
+  .invite-strip .is-desc{margin:0;font-size:13.5px;line-height:1.75;color:#46535f;}
+  .invite-strip .is-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-height:46px;padding:10px 18px;
+    background:var(--gold);color:#fff;border-radius:10px;
+    font-size:14px;font-weight:800;text-decoration:none;text-align:center;
+  }
+  .invite-strip .is-btn:hover,.invite-strip .is-btn:focus{background:#8d6520;color:#fff;text-decoration:none;}
   .rlink.gold{background:var(--gold);border-color:var(--gold);}
   .rlink.gold:hover,.rlink.gold:focus{background:#8d6520;border-color:#8d6520;}
 
@@ -665,6 +684,14 @@
     </div>
 
     <p class="paths-note">심화편은 세 갈래로 이어집니다 — <a href="#advanced-book">전자책 한 권</a>, <a href="#advanced-lecture">12월 9일 특강 두 시간</a>, 그리고 <a href="#advanced-form">심화 과정 오픈 알림 신청</a>. 순서는 어느 쪽부터 보셔도 됩니다.</p>
+
+    <div class="invite-strip">
+      <div>
+        <p class="is-title">피클(Pickle)이 아직 없다면?</p>
+        <p class="is-desc">한국에서는 기존 사용자의 초대 링크로 가입이 끝납니다. 아래 링크로 시작하시면 가입 완료 시 <b>양쪽 모두 무료 초기화 티켓</b>을 받습니다. (선착순 5명)</p>
+      </div>
+      <a class="is-btn" href="https://pickle.com/i/6K5LFZZ2" target="_blank" rel="noopener">원장님 초대 링크로 시작하기 →</a>
+    </div>
   </div>
 </section>
 
